@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Maven: clean install",
+            "type": "shell",
+            "command": "./mvnw clean install -DskipTests",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "Maven: spring-boot:run",
+            "type": "shell",
+            "command": "./mvnw spring-boot:run",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Maven: clean",
+            "type": "shell",
+            "command": "./mvnw clean",
+            "group": "build",
+            "problemMatcher": []
+        }
+    ]
+}

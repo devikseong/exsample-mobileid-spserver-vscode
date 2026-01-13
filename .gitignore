@@ -1,0 +1,34 @@
+# Build outputs
+/build/
+/target/
+/bin/
+
+# Gradle
+/.gradle/
+gradlew
+gradlew.bat
+
+# Maven
+mvnw
+mvnw.cmd
+
+# IDE - Eclipse
+/.settings/
+/.project
+/.classpath
+
+# IDE - VS Code
+# /.vscode/
+# *.code-workspace
+
+# IDE - IntelliJ
+/.idea/
+*.iml
+
+# Logs
+/logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
